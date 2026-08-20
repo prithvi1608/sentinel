@@ -65,7 +65,9 @@ export type AIResult = {
   requires_human_review: boolean;
 };
 
-const BASE_URL = "http://127.0.0.1:8000";
+const BASE_URL =
+  import.meta.env.VITE_API_BASE_URL ||
+  "http://127.0.0.1:8000";
 
 export async function getAlerts(): Promise<SentinelAlert[]> {
   const response = await fetch(`${BASE_URL}/api/cases`);
