@@ -24,6 +24,7 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:5173",
         "http://localhost:5174",
+        "https://sentinel-frontend-yuj1.onrender.com",
     ],
     allow_credentials=False,
     allow_methods=["*"],
