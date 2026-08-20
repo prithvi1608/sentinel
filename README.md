@@ -2,7 +2,7 @@
 
 **AI-Assisted AML Investigation and SAR Drafting Platform**
 
-Sentinel is a prototype AML investigation platform that combines deterministic backend analysis with AI-assisted SAR drafting while keeping the compliance officer in control of the final review process.
+Sentinel is a prototype AML investigation platform that combines deterministic Backend analysis with AI-assisted SAR drafting while keeping the compliance officer in control of the final review process.
 
 ---
 
@@ -14,7 +14,7 @@ Sentinel is available as a publicly accessible deployment:
 
 **Application:** https://sentinel-frontend-yuj1.onrender.com
 
-The frontend communicates with a separately deployed FastAPI backend hosted on Render.
+The frontend communicates with a separately deployed FastAPI Backend hosted on Render.
 
 > Note: The services use Render's free hosting tier. If a service has been inactive, the first request may take additional time while the service starts.
 
@@ -32,10 +32,10 @@ The AI-assisted SAR feature also requires access to the configured n8n workflow 
 
 ## Backend Setup
 
-Open a terminal in the backend directory:
+Open a terminal in the Backend directory:
 
 ```bash
-cd backend
+cd Backend
 ```
 
 Create a virtual environment:
@@ -60,13 +60,13 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-Start the backend:
+Start the Backend:
 
 ```bash
 python -m uvicorn app:app --reload
 ```
 
-The FastAPI backend should run at:
+The FastAPI Backend should run at:
 
 ```text
 http://127.0.0.1:8000
@@ -81,7 +81,7 @@ Keep this terminal running.
 Open a second terminal:
 
 ```bash
-cd frontend
+cd Frontend
 ```
 
 Install dependencies:
@@ -137,9 +137,9 @@ Click:
 Analyze with Sentinel
 ```
 
-The frontend calls the FastAPI backend.
+The frontend calls the FastAPI Backend.
 
-The backend prepares the investigation payload and sends it to the n8n AI workflow.
+The Backend prepares the investigation payload and sends it to the n8n AI workflow.
 
 The AI response is returned to Sentinel and displayed in the Investigation page.
 
@@ -228,10 +228,10 @@ This restores the original prototype state, including:
 Backend dependencies are defined in:
 
 ```text
-backend/requirements.txt
+Backend/requirements.txt
 ```
 
-Core backend technologies include:
+Core Backend technologies include:
 
 - FastAPI
 - Uvicorn
@@ -339,13 +339,13 @@ It handles:
 - compact dashboard mode
 - demo reset controls
 
-The frontend receives case data dynamically from the backend.
+The frontend receives case data dynamically from the Backend.
 
 ---
 
 ## Backend Layer
 
-The FastAPI backend is the main integration layer.
+The FastAPI Backend is the main integration layer.
 
 It handles:
 
@@ -366,7 +366,7 @@ It handles:
 
 Sentinel deliberately separates deterministic calculations from generative AI.
 
-The backend calculates:
+The Backend calculates:
 
 - total transaction amount
 - largest transaction
@@ -376,13 +376,13 @@ The backend calculates:
 - risk indicators
 - recommended priority
 
-These values come from backend logic rather than the language model.
+These values come from Backend logic rather than the language model.
 
 ---
 
 ## AI Integration
 
-The backend sends a structured investigation payload to the n8n workflow.
+The Backend sends a structured investigation payload to the n8n workflow.
 
 The AI workflow receives:
 
@@ -455,10 +455,10 @@ The compliance officer remains responsible for reviewing and editing the output.
 Prototype case data is stored as structured JSON case files in:
 
 ```text
-backend/data/cases/
+Backend/data/cases/
 ```
 
-Cases are loaded and validated by the backend when Sentinel starts.
+Cases are loaded and validated by the Backend when Sentinel starts.
 
 The current prototype includes multiple AML test cases representing different transaction and risk scenarios.
 
@@ -499,7 +499,7 @@ Current prototype limitations include:
 - no autonomous SAR filing
 - no autonomous compliance decision-making
 - browser storage is used for some prototype UI state
-- workflow case changes are held in prototype backend state during runtime
+- workflow case changes are held in prototype Backend state during runtime
 
 The SAR narrative produced by the AI is always treated as a draft.
 
@@ -512,7 +512,7 @@ Human review remains mandatory.
 ```text
 sentinel/
 |
-|-- backend/
+|-- Backend/
 |   |-- app.py
 |   |-- models.py
 |   |-- database.py
