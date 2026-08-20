@@ -8,6 +8,16 @@ Sentinel is a prototype AML investigation platform that combines deterministic b
 
 # 1. How to Run / Test the Prototype
 
+## Live Deployment
+
+Sentinel is available as a publicly accessible deployment:
+
+**Application:** https://sentinel-frontend-yuj1.onrender.com
+
+The frontend communicates with a separately deployed FastAPI backend hosted on Render.
+
+> Note: The services use Render's free hosting tier. If a service has been inactive, the first request may take additional time while the service starts.
+
 ## Prerequisites
 
 Install:
