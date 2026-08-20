@@ -1,0 +1,82 @@
+{
+    "case_id": "CASE-018",
+
+    "customer": {
+        "name": "Zara Imani",
+        "customer_id": "CUST-018",
+        "account_type": "current",
+        "account_number": "XXXX1847",
+        "relationship_since": "2025-01-20",
+
+        "expected_monthly_activity": {
+            "amount": 6500,
+            "currency": "MYR",
+            "description": "Expected activity is based on limited historical information. The customer's current source of funds and detailed transaction purpose profile have not been fully updated."
+        }
+    },
+
+    "activity_period": {
+        "start_date": "2026-07-01",
+        "end_date": "2026-07-31"
+    },
+
+    "transactions": [
+        {
+            "transaction_id": "TXN-001",
+            "date": "2026-07-04",
+            "type": "bank_transfer",
+            "amount": 8200,
+            "currency": "MYR",
+            "counterparty": "Mutiara Services Enterprise",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-002",
+            "date": "2026-07-09",
+            "type": "bank_transfer",
+            "amount": 13500,
+            "currency": "MYR",
+            "counterparty": "Nexus Commercial Solutions",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-003",
+            "date": "2026-07-14",
+            "type": "wire_transfer",
+            "amount": 16500,
+            "currency": "MYR",
+            "counterparty": "Lion Crest Services Pte Ltd",
+            "counterparty_country": "SG"
+        },
+        {
+            "transaction_id": "TXN-004",
+            "date": "2026-07-19",
+            "type": "bank_transfer",
+            "amount": 9400,
+            "currency": "MYR",
+            "counterparty": "Farah Enterprise",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-005",
+            "date": "2026-07-25",
+            "type": "card_payment",
+            "amount": 620,
+            "currency": "MYR",
+            "counterparty": "City Market Sdn Bhd",
+            "counterparty_country": "MY"
+        }
+    ],
+
+    "alert_type": "profile_deviation",
+
+    "status": "under_review",
+
+    "officer_notes": "The account shows transaction activity above the currently recorded expected profile, including an international transfer. However, the customer's KYC information has not been sufficiently updated to establish whether the activity is consistent with the customer's current circumstances.",
+
+    "findings": "The available transaction data shows a deviation from the recorded customer profile, but there is insufficient current KYC and source-of-funds information to determine whether the activity has a legitimate explanation. Updated customer information is required before a reliable conclusion can be reached.",
+
+    "reason_for_suspicion": "The AML monitoring system generated an alert because the transaction activity exceeded the recorded expected profile and included an international transfer. Assessment is limited because important customer profile information is outdated or incomplete.",
+
+    "supporting_information": null
+}

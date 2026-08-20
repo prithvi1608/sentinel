@@ -1,0 +1,82 @@
+{
+    "case_id": "CASE-007",
+
+    "customer": {
+        "name": "Amirul Hakim",
+        "customer_id": "CUST-007",
+        "account_type": "savings",
+        "account_number": "XXXX5629",
+        "relationship_since": "2022-05-11",
+
+        "expected_monthly_activity": {
+            "amount": 6500,
+            "currency": "MYR",
+            "description": "Regular salary income and personal expenditure, typically between MYR 5,000 and MYR 8,000 per month."
+        }
+    },
+
+    "activity_period": {
+        "start_date": "2026-07-01",
+        "end_date": "2026-07-31"
+    },
+
+    "transactions": [
+        {
+            "transaction_id": "TXN-001",
+            "date": "2026-07-02",
+            "type": "salary",
+            "amount": 5900,
+            "currency": "MYR",
+            "counterparty": "Apex Technical Services Sdn Bhd",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-002",
+            "date": "2026-07-10",
+            "type": "bank_transfer",
+            "amount": 48000,
+            "currency": "MYR",
+            "counterparty": "Zenith Commercial Enterprise",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-003",
+            "date": "2026-07-11",
+            "type": "bank_transfer",
+            "amount": 44000,
+            "currency": "MYR",
+            "counterparty": "Kencana Trading Services",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-004",
+            "date": "2026-07-18",
+            "type": "card_payment",
+            "amount": 380,
+            "currency": "MYR",
+            "counterparty": "Fresh Market Sdn Bhd",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-005",
+            "date": "2026-07-25",
+            "type": "bank_transfer",
+            "amount": 1200,
+            "currency": "MYR",
+            "counterparty": "Ahmad Firdaus",
+            "counterparty_country": "MY"
+        }
+    ],
+
+    "alert_type": "rapid_movement_of_funds",
+
+    "status": "under_review",
+
+    "officer_notes": "A large domestic transfer was received from an unfamiliar counterparty, followed the next day by a substantial outgoing transfer to another unfamiliar counterparty. This pattern differs significantly from the customer's usual salary-based personal account activity.",
+
+    "findings": "The close timing between the large incoming and outgoing transfers indicates rapid movement of funds through the account. The relationship between the customer and both counterparties and the economic purpose of the transactions have not yet been established.",
+
+    "reason_for_suspicion": "The AML monitoring system generated an alert because a large incoming transfer was followed shortly afterward by a substantial outgoing transfer, which was inconsistent with the customer's historical account activity.",
+
+    "supporting_information": "The customer's KYC profile and historical account statements are available. No invoices, agreements, or other documentation explaining the large transfers have been provided."
+}

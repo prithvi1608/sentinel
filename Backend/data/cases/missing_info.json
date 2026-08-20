@@ -1,0 +1,73 @@
+{
+    "case_id": "CASE-004",
+
+    "customer": {
+        "name": "Siti Nur Amal",
+        "customer_id": "CUST-004",
+        "account_type": "savings",
+        "account_number": "XXXX6048",
+        "relationship_since": "2024-02-19",
+
+        "expected_monthly_activity": {
+            "amount": 4500,
+            "currency": "MYR",
+            "description": "Regular salary credits and personal spending, typically between MYR 3,500 and MYR 5,500 per month."
+        }
+    },
+
+    "activity_period": {
+        "start_date": "2026-07-01",
+        "end_date": "2026-07-31"
+    },
+
+    "transactions": [
+        {
+            "transaction_id": "TXN-001",
+            "date": "2026-07-03",
+            "type": "salary",
+            "amount": 4300,
+            "currency": "MYR",
+            "counterparty": "Bright Horizon Services Sdn Bhd",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-002",
+            "date": "2026-07-09",
+            "type": "bank_transfer",
+            "amount": 14500,
+            "currency": "MYR",
+            "counterparty": null,
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-003",
+            "date": "2026-07-12",
+            "type": "bank_transfer",
+            "amount": 9800,
+            "currency": "MYR",
+            "counterparty": null,
+            "counterparty_country": null
+        },
+        {
+            "transaction_id": "TXN-004",
+            "date": "2026-07-18",
+            "type": "cash_withdrawal",
+            "amount": 7000,
+            "currency": "MYR",
+            "counterparty": "Branch Cash Withdrawal",
+            "counterparty_country": "MY"
+        }
+    ],
+
+    "alert_type": "missing_information",
+
+    "status": "under_review",
+
+    "officer_notes": "The account received two unusually large transfers compared with the customer's normal activity. Counterparty information is incomplete for both transfers, and the purpose of the transactions has not yet been confirmed.",
+
+    "findings": "The available information is insufficient to determine whether the unusual activity has a legitimate explanation. Additional counterparty details and source-of-funds documentation are required before the investigation can be concluded.",
+
+    "reason_for_suspicion": "The AML monitoring system generated an alert because the account received transactions significantly above the customer's expected monthly activity, while important counterparty and transaction-purpose information was unavailable.",
+
+    "supporting_information": null
+}

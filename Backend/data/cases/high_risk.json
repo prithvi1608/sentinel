@@ -1,0 +1,82 @@
+{
+    "case_id": "CASE-001",
+
+    "customer": {
+        "name": "Aiman Rahman",
+        "customer_id": "CUST-001",
+        "account_type": "savings",
+        "account_number": "XXXX4821",
+        "relationship_since": "2021-06-14",
+
+        "expected_monthly_activity": {
+            "amount": 6000,
+            "currency": "MYR",
+            "description": "Salary income and normal personal expenses, typically between MYR 4,000 and MYR 7,000 per month."
+        }
+    },
+
+    "activity_period": {
+        "start_date": "2026-07-01",
+        "end_date": "2026-07-31"
+    },
+
+    "transactions": [
+        {
+            "transaction_id": "TXN-001",
+            "date": "2026-07-03",
+            "type": "salary",
+            "amount": 5200,
+            "currency": "MYR",
+            "counterparty": "Meridian Digital Solutions Sdn Bhd",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-002",
+            "date": "2026-07-09",
+            "type": "bank_transfer",
+            "amount": 18500,
+            "currency": "MYR",
+            "counterparty": "Orion Trading Services",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-003",
+            "date": "2026-07-12",
+            "type": "bank_transfer",
+            "amount": 24000,
+            "currency": "MYR",
+            "counterparty": "Nova Consulting Enterprise",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-004",
+            "date": "2026-07-15",
+            "type": "wire_transfer",
+            "amount": 39000,
+            "currency": "MYR",
+            "counterparty": "Al Noor General Trading LLC",
+            "counterparty_country": "AE"
+        },
+        {
+            "transaction_id": "TXN-005",
+            "date": "2026-07-21",
+            "type": "card_payment",
+            "amount": 420,
+            "currency": "MYR",
+            "counterparty": "Metro Retail Sdn Bhd",
+            "counterparty_country": "MY"
+        }
+    ],
+
+    "alert_type": "unusual_activity",
+
+    "status": "under_review",
+
+    "officer_notes": "The account shows a sudden change from its historical personal-use pattern. Two unusually large domestic incoming transfers were followed shortly afterward by a large international wire transfer to a previously unseen counterparty.",
+
+    "findings": "The reviewed activity appears inconsistent with the customer's expected monthly activity and established account profile. The relationship between the customer and the new counterparties has not yet been established.",
+
+    "reason_for_suspicion": "The AML monitoring system generated an alert because the account experienced unusually large transactions compared with the customer's expected activity, including funds received from new counterparties followed by a significant international transfer.",
+
+    "supporting_information": "Customer KYC profile and account transaction history are available. No documentation has yet been provided explaining the purpose of the large incoming transfers or the international wire transfer."
+}

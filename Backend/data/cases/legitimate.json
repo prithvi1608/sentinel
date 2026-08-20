@@ -1,0 +1,73 @@
+{
+    "case_id": "CASE-003",
+
+    "customer": {
+        "name": "Daniel Lee Wei Ming",
+        "customer_id": "CUST-003",
+        "account_type": "savings",
+        "account_number": "XXXX2194",
+        "relationship_since": "2019-11-22",
+
+        "expected_monthly_activity": {
+            "amount": 7500,
+            "currency": "MYR",
+            "description": "Regular salary credits, household spending, and occasional domestic transfers, typically between MYR 6,000 and MYR 9,000 per month."
+        }
+    },
+
+    "activity_period": {
+        "start_date": "2026-07-01",
+        "end_date": "2026-07-31"
+    },
+
+    "transactions": [
+        {
+            "transaction_id": "TXN-001",
+            "date": "2026-07-02",
+            "type": "salary",
+            "amount": 7200,
+            "currency": "MYR",
+            "counterparty": "Pacific Systems Sdn Bhd",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-002",
+            "date": "2026-07-10",
+            "type": "bank_transfer",
+            "amount": 185000,
+            "currency": "MYR",
+            "counterparty": "Lim & Partners Client Account",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-003",
+            "date": "2026-07-14",
+            "type": "bank_transfer",
+            "amount": 25000,
+            "currency": "MYR",
+            "counterparty": "SecureHome Mortgage Services",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-004",
+            "date": "2026-07-19",
+            "type": "card_payment",
+            "amount": 560,
+            "currency": "MYR",
+            "counterparty": "City Grocer Sdn Bhd",
+            "counterparty_country": "MY"
+        }
+    ],
+
+    "alert_type": "high_value_transaction",
+
+    "status": "closed",
+
+    "officer_notes": "A large incoming domestic transfer was identified that was significantly above the customer's normal account activity. The customer was contacted and provided documentation relating to the sale of a residential property.",
+
+    "findings": "The incoming funds were verified as proceeds from a legitimate property sale. The transaction amount and payment source were consistent with the supporting sale documentation, and no additional suspicious activity was identified during the review period.",
+
+    "reason_for_suspicion": "The AML monitoring system generated an alert because the account received a high-value payment that was significantly above the customer's expected monthly activity.",
+
+    "supporting_information": "A signed property sale agreement, solicitor correspondence, and payment documentation were provided and reviewed. The documents support the stated source and purpose of funds."
+}

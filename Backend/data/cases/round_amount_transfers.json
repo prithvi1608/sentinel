@@ -1,0 +1,91 @@
+{
+    "case_id": "CASE-017",
+
+    "customer": {
+        "name": "Hakim Roslan",
+        "customer_id": "CUST-017",
+        "account_type": "current",
+        "account_number": "XXXX7312",
+        "relationship_since": "2021-12-06",
+
+        "expected_monthly_activity": {
+            "amount": 8000,
+            "currency": "MYR",
+            "description": "Regular salary income, household expenses, and occasional domestic transfers, typically between MYR 6,000 and MYR 10,000 per month."
+        }
+    },
+
+    "activity_period": {
+        "start_date": "2026-07-01",
+        "end_date": "2026-07-31"
+    },
+
+    "transactions": [
+        {
+            "transaction_id": "TXN-001",
+            "date": "2026-07-02",
+            "type": "salary",
+            "amount": 7600,
+            "currency": "MYR",
+            "counterparty": "Sterling Tech Services Sdn Bhd",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-002",
+            "date": "2026-07-06",
+            "type": "bank_transfer",
+            "amount": 10000,
+            "currency": "MYR",
+            "counterparty": "Azlan Trading",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-003",
+            "date": "2026-07-09",
+            "type": "bank_transfer",
+            "amount": 10000,
+            "currency": "MYR",
+            "counterparty": "Bumi Resources Enterprise",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-004",
+            "date": "2026-07-12",
+            "type": "bank_transfer",
+            "amount": 10000,
+            "currency": "MYR",
+            "counterparty": "Kencana Services",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-005",
+            "date": "2026-07-15",
+            "type": "bank_transfer",
+            "amount": 10000,
+            "currency": "MYR",
+            "counterparty": "Rakyat Commercial Solutions",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-006",
+            "date": "2026-07-20",
+            "type": "card_payment",
+            "amount": 540,
+            "currency": "MYR",
+            "counterparty": "Neighbourhood Grocer Sdn Bhd",
+            "counterparty_country": "MY"
+        }
+    ],
+
+    "alert_type": "repeated_round_amounts",
+
+    "status": "under_review",
+
+    "officer_notes": "The account showed several domestic transfers of identical round values to different counterparties within a short period. This pattern differs from the customer's usual salary-based personal activity.",
+
+    "findings": "The repeated round-amount payments require further investigation because their similarity, frequency, and involvement of multiple counterparties are inconsistent with the customer's expected account behaviour. The purpose of the payments has not yet been established.",
+
+    "reason_for_suspicion": "The AML monitoring system generated an alert after identifying repeated transfers of identical round amounts to multiple counterparties within a short period.",
+
+    "supporting_information": "The customer's KYC profile and historical transaction records are available. No invoices, agreements, or other documents explaining the repeated payments have been provided."
+}

@@ -1,0 +1,100 @@
+{
+	"case_id": "CASE-016",
+
+	"customer": {
+		"name": "Alya Sofea",
+		"customer_id": "CUST-016",
+		"account_type": "savings",
+		"account_number": "XXXX4926",
+		"relationship_since": "2022-07-14",
+
+		"expected_monthly_activity": {
+			"amount": 5200,
+			"currency": "MYR",
+			"description": "Regular salary income and personal expenses, typically between MYR 4,000 and MYR 6,500 per month, with limited incoming transfers from third parties."
+		}
+	},
+
+	"activity_period": {
+		"start_date": "2026-07-01",
+		"end_date": "2026-07-31"
+	},
+
+	"transactions": [
+		{
+			"transaction_id": "TXN-001",
+			"date": "2026-07-02",
+			"type": "salary",
+			"amount": 5000,
+			"currency": "MYR",
+			"counterparty": "Cobalt Media Services Sdn Bhd",
+			"counterparty_country": "MY"
+		},
+		{
+			"transaction_id": "TXN-002",
+			"date": "2026-07-07",
+			"type": "bank_transfer",
+			"amount": 7200,
+			"currency": "MYR",
+			"counterparty": "Rafiq Enterprise",
+			"counterparty_country": "MY"
+		},
+		{
+			"transaction_id": "TXN-003",
+			"date": "2026-07-09",
+			"type": "bank_transfer",
+			"amount": 8600,
+			"currency": "MYR",
+			"counterparty": "Maya Trading",
+			"counterparty_country": "MY"
+		},
+		{
+			"transaction_id": "TXN-004",
+			"date": "2026-07-11",
+			"type": "bank_transfer",
+			"amount": 6900,
+			"currency": "MYR",
+			"counterparty": "Danish Services",
+			"counterparty_country": "MY"
+		},
+		{
+			"transaction_id": "TXN-005",
+			"date": "2026-07-13",
+			"type": "bank_transfer",
+			"amount": 9100,
+			"currency": "MYR",
+			"counterparty": "Nusa Retail Enterprise",
+			"counterparty_country": "MY"
+		},
+		{
+			"transaction_id": "TXN-006",
+			"date": "2026-07-18",
+			"type": "bank_transfer",
+			"amount": 7800,
+			"currency": "MYR",
+			"counterparty": "Farid Consultancy",
+			"counterparty_country": "MY"
+		},
+		{
+			"transaction_id": "TXN-007",
+			"date": "2026-07-25",
+			"type": "card_payment",
+			"amount": 450,
+			"currency": "MYR",
+			"counterparty": "Town Centre Mart Sdn Bhd",
+			"counterparty_country": "MY"
+		}
+	],
+
+	"alert_type": "multiple_counterparties",
+
+	"status": "under_review",
+
+	"officer_notes": "The account received several transfers from multiple unfamiliar third parties within a short period. This differs from the customer's historical pattern, which consists mainly of salary income and personal expenditure.",
+
+	"findings": "The number and frequency of incoming transfers from unrelated counterparties are inconsistent with the customer's expected personal account activity. The relationship between the customer and the counterparties has not yet been established.",
+
+	"reason_for_suspicion": "The AML monitoring system generated an alert because multiple incoming transfers from unfamiliar counterparties represented a significant deviation from the customer's historical account behaviour.",
+
+	"supporting_information": "The customer's KYC profile and historical transaction records are available. No documentation has been provided explaining the purpose of the incoming transfers or the customer's relationship with the counterparties."
+}

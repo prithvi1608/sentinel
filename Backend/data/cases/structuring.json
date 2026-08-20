@@ -1,0 +1,91 @@
+{
+    "case_id": "CASE-008",
+
+    "customer": {
+        "name": "Faris Iskandar",
+        "customer_id": "CUST-008",
+        "account_type": "savings",
+        "account_number": "XXXX8053",
+        "relationship_since": "2021-08-26",
+
+        "expected_monthly_activity": {
+            "amount": 7000,
+            "currency": "MYR",
+            "description": "Regular salary income and personal expenses, typically between MYR 5,500 and MYR 8,500 per month, with infrequent cash deposits."
+        }
+    },
+
+    "activity_period": {
+        "start_date": "2026-07-01",
+        "end_date": "2026-07-31"
+    },
+
+    "transactions": [
+        {
+            "transaction_id": "TXN-001",
+            "date": "2026-07-02",
+            "type": "salary",
+            "amount": 6400,
+            "currency": "MYR",
+            "counterparty": "Nexus Business Solutions Sdn Bhd",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-002",
+            "date": "2026-07-08",
+            "type": "cash_deposit",
+            "amount": 7800,
+            "currency": "MYR",
+            "counterparty": "Self Cash Deposit",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-003",
+            "date": "2026-07-09",
+            "type": "cash_deposit",
+            "amount": 7600,
+            "currency": "MYR",
+            "counterparty": "Self Cash Deposit",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-004",
+            "date": "2026-07-11",
+            "type": "cash_deposit",
+            "amount": 7900,
+            "currency": "MYR",
+            "counterparty": "Self Cash Deposit",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-005",
+            "date": "2026-07-13",
+            "type": "cash_deposit",
+            "amount": 7400,
+            "currency": "MYR",
+            "counterparty": "Self Cash Deposit",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-006",
+            "date": "2026-07-20",
+            "type": "card_payment",
+            "amount": 520,
+            "currency": "MYR",
+            "counterparty": "Greenfield Supermarket Sdn Bhd",
+            "counterparty_country": "MY"
+        }
+    ],
+
+    "alert_type": "structuring_pattern",
+
+    "status": "under_review",
+
+    "officer_notes": "Multiple cash deposits of similar values were made within a short period despite the account historically showing limited cash deposit activity. The deposits represent a significant change from the customer's usual salary-based account behaviour.",
+
+    "findings": "The repeated cash deposits require further investigation because their frequency, similarity in value, and close timing are inconsistent with the customer's expected activity. The source and purpose of the deposited cash have not yet been established.",
+
+    "reason_for_suspicion": "The AML monitoring system generated an alert after identifying multiple similar cash deposits within a short period that were inconsistent with the customer's historical account profile.",
+
+    "supporting_information": "The customer's KYC profile and historical transaction records are available. No documentation explaining the source of the repeated cash deposits has been provided."
+}

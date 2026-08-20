@@ -1,0 +1,82 @@
+{
+	"case_id": "CASE-006",
+
+	"customer": {
+		"name": "Hafiz Zulkifli",
+		"customer_id": "CUST-006",
+		"account_type": "savings",
+		"account_number": "XXXX3475",
+		"relationship_since": "2023-01-17",
+
+		"expected_monthly_activity": {
+			"amount": 5500,
+			"currency": "MYR",
+			"description": "Regular salary income and personal expenses, typically between MYR 4,500 and MYR 6,500 per month, with limited historical cash deposit activity."
+		}
+	},
+
+	"activity_period": {
+		"start_date": "2026-07-01",
+		"end_date": "2026-07-31"
+	},
+
+	"transactions": [
+		{
+			"transaction_id": "TXN-001",
+			"date": "2026-07-02",
+			"type": "salary",
+			"amount": 5100,
+			"currency": "MYR",
+			"counterparty": "Crescent Technology Services Sdn Bhd",
+			"counterparty_country": "MY"
+		},
+		{
+			"transaction_id": "TXN-002",
+			"date": "2026-07-08",
+			"type": "cash_deposit",
+			"amount": 9000,
+			"currency": "MYR",
+			"counterparty": "Self Cash Deposit",
+			"counterparty_country": "MY"
+		},
+		{
+			"transaction_id": "TXN-003",
+			"date": "2026-07-12",
+			"type": "cash_deposit",
+			"amount": 11500,
+			"currency": "MYR",
+			"counterparty": "Self Cash Deposit",
+			"counterparty_country": "MY"
+		},
+		{
+			"transaction_id": "TXN-004",
+			"date": "2026-07-17",
+			"type": "cash_deposit",
+			"amount": 10500,
+			"currency": "MYR",
+			"counterparty": "Self Cash Deposit",
+			"counterparty_country": "MY"
+		},
+		{
+			"transaction_id": "TXN-005",
+			"date": "2026-07-24",
+			"type": "card_payment",
+			"amount": 740,
+			"currency": "MYR",
+			"counterparty": "Urban Market Sdn Bhd",
+			"counterparty_country": "MY"
+		}
+	],
+
+	"alert_type": "unusual_cash_activity",
+
+	"status": "under_review",
+
+	"officer_notes": "Several cash deposits were observed during the review period despite the account historically being used primarily for salary income and personal expenditure. The source and purpose of the additional cash have not yet been established.",
+
+	"findings": "The frequency and size of the cash deposits are inconsistent with the customer's expected account activity. Further information is required to establish the source of the cash and determine whether it is consistent with the customer's profile.",
+
+	"reason_for_suspicion": "The AML monitoring system generated an alert because repeated cash deposits represented a significant deviation from the customer's historical salary-based account activity.",
+
+	"supporting_information": "The customer's existing KYC profile and historical account statements are available. No documentation explaining the source of the cash deposits has yet been provided."
+}

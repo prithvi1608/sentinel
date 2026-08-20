@@ -1,0 +1,91 @@
+{
+	"case_id": "CASE-020",
+
+	"customer": {
+		"name": "Straits Office Solutions Sdn Bhd",
+		"customer_id": "CUST-020",
+		"account_type": "business_current",
+		"account_number": "XXXX9517",
+		"relationship_since": "2019-02-11",
+
+		"expected_monthly_activity": {
+			"amount": 140000,
+			"currency": "MYR",
+			"description": "Regular domestic customer receipts and supplier payments, typically between MYR 110,000 and MYR 170,000 per month, with limited historical international activity."
+		}
+	},
+
+	"activity_period": {
+		"start_date": "2026-07-01",
+		"end_date": "2026-07-31"
+	},
+
+	"transactions": [
+		{
+			"transaction_id": "TXN-001",
+			"date": "2026-07-02",
+			"type": "bank_transfer",
+			"amount": 38000,
+			"currency": "MYR",
+			"counterparty": "Metro Corporate Supplies Sdn Bhd",
+			"counterparty_country": "MY"
+		},
+		{
+			"transaction_id": "TXN-002",
+			"date": "2026-07-06",
+			"type": "wire_transfer",
+			"amount": 115000,
+			"currency": "MYR",
+			"counterparty": "Golden Harbor Commercial Pte Ltd",
+			"counterparty_country": "SG"
+		},
+		{
+			"transaction_id": "TXN-003",
+			"date": "2026-07-09",
+			"type": "wire_transfer",
+			"amount": 97000,
+			"currency": "MYR",
+			"counterparty": "Crescent Gulf Trading LLC",
+			"counterparty_country": "AE"
+		},
+		{
+			"transaction_id": "TXN-004",
+			"date": "2026-07-13",
+			"type": "bank_transfer",
+			"amount": 84000,
+			"currency": "MYR",
+			"counterparty": "Silverline Commercial Enterprise",
+			"counterparty_country": "MY"
+		},
+		{
+			"transaction_id": "TXN-005",
+			"date": "2026-07-16",
+			"type": "wire_transfer",
+			"amount": 128000,
+			"currency": "MYR",
+			"counterparty": "Northstar Wholesale Ltd",
+			"counterparty_country": "GB"
+		},
+		{
+			"transaction_id": "TXN-006",
+			"date": "2026-07-22",
+			"type": "bank_transfer",
+			"amount": 29000,
+			"currency": "MYR",
+			"counterparty": "Prime Office Equipment Sdn Bhd",
+			"counterparty_country": "MY"
+		}
+	],
+
+	"alert_type": "profile_deviation",
+
+	"status": "under_review",
+
+	"officer_notes": "The business account showed a significant change from its established domestic transaction pattern during the review period. Multiple high-value international transfers were made to newly observed counterparties in Singapore, the United Arab Emirates, and the United Kingdom.",
+
+	"findings": "The international activity is inconsistent with the company's historical profile, which has primarily involved domestic customers and suppliers. The commercial relationships with the newly observed overseas counterparties and the economic purpose of the high-value transfers have not yet been established.",
+
+	"reason_for_suspicion": "The AML monitoring system generated an alert because the business account showed a substantial deviation from its expected activity, including multiple high-value international transfers to unfamiliar counterparties.",
+
+	"supporting_information": "The company's KYC profile and historical account statements are available. Complete invoices, contracts, shipping records, and other trade documentation supporting the newly observed international transactions have not yet been provided."
+}

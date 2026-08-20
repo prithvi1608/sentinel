@@ -1,0 +1,73 @@
+{
+    "case_id": "CASE-009",
+
+    "customer": {
+        "name": "Imran Shah",
+        "customer_id": "CUST-009",
+        "account_type": "savings",
+        "account_number": "XXXX4362",
+        "relationship_since": "2018-03-09",
+
+        "expected_monthly_activity": {
+            "amount": 1200,
+            "currency": "MYR",
+            "description": "Historically low account activity with occasional small personal transactions, typically below MYR 2,000 per month."
+        }
+    },
+
+    "activity_period": {
+        "start_date": "2026-07-01",
+        "end_date": "2026-07-31"
+    },
+
+    "transactions": [
+        {
+            "transaction_id": "TXN-001",
+            "date": "2026-07-04",
+            "type": "bank_transfer",
+            "amount": 32000,
+            "currency": "MYR",
+            "counterparty": "Northbridge Commercial Services",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-002",
+            "date": "2026-07-07",
+            "type": "bank_transfer",
+            "amount": 27500,
+            "currency": "MYR",
+            "counterparty": "Crestline Trading Enterprise",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-003",
+            "date": "2026-07-09",
+            "type": "wire_transfer",
+            "amount": 41000,
+            "currency": "MYR",
+            "counterparty": "Gulf Horizon Trading LLC",
+            "counterparty_country": "AE"
+        },
+        {
+            "transaction_id": "TXN-004",
+            "date": "2026-07-18",
+            "type": "card_payment",
+            "amount": 230,
+            "currency": "MYR",
+            "counterparty": "Daily Needs Sdn Bhd",
+            "counterparty_country": "MY"
+        }
+    ],
+
+    "alert_type": "dormant_account_activity",
+
+    "status": "under_review",
+
+    "officer_notes": "The account had historically maintained very low transaction activity before showing a sudden increase in high-value transfers during the review period. The recent activity includes payments involving unfamiliar counterparties and an international wire transfer.",
+
+    "findings": "The sudden reactivation and significant increase in account activity are inconsistent with the customer's historical profile. The purpose of the large transfers and the customer's relationship with the new counterparties have not yet been established.",
+
+    "reason_for_suspicion": "The AML monitoring system generated an alert because a historically low-activity account suddenly became active with several large transactions and an international transfer.",
+
+    "supporting_information": "Historical account statements showing limited prior activity are available. No supporting documents have been provided to explain the recent high-value transfers."
+}

@@ -1,0 +1,82 @@
+{
+	"case_id": "CASE-012",
+
+	"customer": {
+		"name": "Mei Lin Tan",
+		"customer_id": "CUST-012",
+		"account_type": "savings",
+		"account_number": "XXXX3814",
+		"relationship_since": "2020-02-18",
+
+		"expected_monthly_activity": {
+			"amount": 9500,
+			"currency": "MYR",
+			"description": "Regular salary income and personal expenses, typically between MYR 8,000 and MYR 11,000 per month."
+		}
+	},
+
+	"activity_period": {
+		"start_date": "2026-07-01",
+		"end_date": "2026-07-31"
+	},
+
+	"transactions": [
+		{
+			"transaction_id": "TXN-001",
+			"date": "2026-07-02",
+			"type": "salary",
+			"amount": 9200,
+			"currency": "MYR",
+			"counterparty": "Aurora Financial Services Sdn Bhd",
+			"counterparty_country": "MY"
+		},
+		{
+			"transaction_id": "TXN-002",
+			"date": "2026-07-05",
+			"type": "bank_transfer",
+			"amount": 46000,
+			"currency": "MYR",
+			"counterparty": "Aurora Financial Services Sdn Bhd",
+			"counterparty_country": "MY"
+		},
+		{
+			"transaction_id": "TXN-003",
+			"date": "2026-07-09",
+			"type": "bank_transfer",
+			"amount": 8000,
+			"currency": "MYR",
+			"counterparty": "SecureHome Mortgage Services",
+			"counterparty_country": "MY"
+		},
+		{
+			"transaction_id": "TXN-004",
+			"date": "2026-07-16",
+			"type": "card_payment",
+			"amount": 890,
+			"currency": "MYR",
+			"counterparty": "Central Department Store Sdn Bhd",
+			"counterparty_country": "MY"
+		},
+		{
+			"transaction_id": "TXN-005",
+			"date": "2026-07-24",
+			"type": "card_payment",
+			"amount": 460,
+			"currency": "MYR",
+			"counterparty": "Fresh Choice Market Sdn Bhd",
+			"counterparty_country": "MY"
+		}
+	],
+
+	"alert_type": "high_value_transaction",
+
+	"status": "closed",
+
+	"officer_notes": "A high-value payment from the customer's existing employer was identified in addition to the customer's normal monthly salary. The payment was significantly larger than the customer's usual account activity and was reviewed to establish its purpose.",
+
+	"findings": "The additional payment was verified as a legitimate annual performance bonus from the customer's employer. Employer documentation and the customer's payslip supported the amount and source of the funds. No additional unusual activity was identified.",
+
+	"reason_for_suspicion": "The AML monitoring system generated an alert because the customer received a payment significantly larger than the expected monthly account activity.",
+
+	"supporting_information": "The customer's payslip, employer bonus letter, and transaction records were reviewed and confirmed that the high-value payment was a legitimate employment-related bonus."
+}

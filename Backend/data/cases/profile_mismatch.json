@@ -1,0 +1,91 @@
+{
+    "case_id": "CASE-011",
+
+    "customer": {
+        "name": "Adam Firdaus",
+        "customer_id": "CUST-011",
+        "account_type": "savings",
+        "account_number": "XXXX6437",
+        "relationship_since": "2024-08-12",
+
+        "expected_monthly_activity": {
+            "amount": 3000,
+            "currency": "MYR",
+            "description": "Low-volume personal account activity consisting mainly of regular income and everyday expenses, typically between MYR 2,000 and MYR 4,000 per month."
+        }
+    },
+
+    "activity_period": {
+        "start_date": "2026-07-01",
+        "end_date": "2026-07-31"
+    },
+
+    "transactions": [
+        {
+            "transaction_id": "TXN-001",
+            "date": "2026-07-03",
+            "type": "bank_transfer",
+            "amount": 2800,
+            "currency": "MYR",
+            "counterparty": "Evergreen Learning Centre Sdn Bhd",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-002",
+            "date": "2026-07-08",
+            "type": "bank_transfer",
+            "amount": 12500,
+            "currency": "MYR",
+            "counterparty": "Metroline Distribution Sdn Bhd",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-003",
+            "date": "2026-07-11",
+            "type": "bank_transfer",
+            "amount": 9800,
+            "currency": "MYR",
+            "counterparty": "Pinnacle Retail Solutions Sdn Bhd",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-004",
+            "date": "2026-07-16",
+            "type": "bank_transfer",
+            "amount": 11700,
+            "currency": "MYR",
+            "counterparty": "Eastpoint Commercial Services Sdn Bhd",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-005",
+            "date": "2026-07-21",
+            "type": "bank_transfer",
+            "amount": 8500,
+            "currency": "MYR",
+            "counterparty": "Nadia Enterprise",
+            "counterparty_country": "MY"
+        },
+        {
+            "transaction_id": "TXN-006",
+            "date": "2026-07-26",
+            "type": "card_payment",
+            "amount": 310,
+            "currency": "MYR",
+            "counterparty": "Everyday Mart Sdn Bhd",
+            "counterparty_country": "MY"
+        }
+    ],
+
+    "alert_type": "profile_deviation",
+
+    "status": "under_review",
+
+    "officer_notes": "The personal savings account received several transfers from business entities during the review period. The frequency and value of these payments differ substantially from the customer's historically low-volume personal account activity.",
+
+    "findings": "The observed transactions appear more consistent with commercial activity than the expected use of the customer's personal savings account. Further information is required to establish the customer's relationship with the business counterparties and the purpose of the payments.",
+
+    "reason_for_suspicion": "The AML monitoring system generated an alert because multiple business-related transfers were inconsistent with the customer's expected low-volume personal banking profile.",
+
+    "supporting_information": "The customer's existing KYC profile and historical account statements are available. No invoices, contracts, or other documentation explaining the business-related payments have been provided."
+}
